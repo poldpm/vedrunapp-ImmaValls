@@ -1,13 +1,13 @@
 {
   "mestra": "Imma Valls",
-  "mareVersio": "v391",
+  "mareVersio": "v392",
   "propis": [
     "manual.html",
     "manifest.webmanifest",
     "manifest.json"
   ],
   "rol": "direccio",
-  "sincronitzat": "2026-11-25",
+  "sincronitzat": "2026-11-29",
   "fitxersMare": [
     ".gitignore",
     "CLAUDE.md",
